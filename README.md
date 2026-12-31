@@ -9,7 +9,7 @@ I’m pursuing a B.S. in Information Systems and Cybersecurity at The University
 - **Programming:** Java (Eclipse), Python (Spyder),SQL
 - **Analytics:** Advanced Microsoft Excel, KPI tracking, conversion analysis and reporting
 - **Networking & security:** Cisco Packet Tracer, Wireshark, Nmap and OSINT coursework
-- **Business systems:** ResMan, Knock CRM, Square and Google Workspace
+- **Business systems:** ResMan, Knock CRM, Square and Google & Microsoft Workspace
 
 ## Professional & leadership experience
 
